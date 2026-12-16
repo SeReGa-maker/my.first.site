@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Моё портфолио</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+ 
+    <div>
+  <section class="hero">
+    <div class="container hero-content">
+      <div class="hero-image">
+      <img src="photo.face.png" alt="мое фото" class="profile-pic">
+  </div>
+   
+
+      <div class="hero-text">
+      <h1>Привет, я Серега</h1>
+      <p>Создаю простые и красивые сайты на HTML/CSS. Помогу превратить твою идею в работающий продукт.</p>
+      <a href="#goals" class="btn">Хочу обсудить проект 🚀</a>
+    </div>
+  </section>
+
+  <!-- Секция с целями/услугами -->
+  <section id="goals" class="container" style="padding: 60px 0;">
+    <h2 style="text-align: center; margin-bottom: 40px;">Что я умею</h2>
+    
+    <div class="goals-grid">
+      <!-- Карточка 1 -->
+      <div class="goal-card">
+        <h3>Адаптивная вёрстка</h3>
+        <p>Сайт будет отлично выглядеть и на компьютере, и на телефоне.</p>
+      </div>
+      <!-- Карточка 2 -->
+      <div class="goal-card">
+        <h3>Чистый код</h3>
+        <p>Пишу код так, чтобы его мог понять другой разработчик.</p>
+      </div>
+      <!-- Карточка 3 -->
+      <div class="goal-card">
+        <h3>Анимации</h3>
+        <p>Добавляю плавные эффекты, чтобы сайт был живым и приятным.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Блок "Как я работаю" -->
+<section id="process" class="container" style="padding: 80px 0;">
+  <h2 style="text-align: center; margin-bottom: 50px;">Как мы будем работать</h2>
+  
+  <div class="process-grid">
+    <!-- Этап 1 -->
+    <div class="process-step">
+      <div class="step-number">01</div>
+      <h3>Обсуждение задачи</h3>
+      <p>Вы рассказываете, что нужно. Я задаю уточняющие вопросы и составляю ТЗ.</p>
+    </div>
+
+    <!-- Этап 2 -->
+    <div class="process-step">
+      <div class="step-number">02</div>
+      <h3>Прототип и дизайн</h3>
+      <p>Рисую примерный макет в голове или делаю набросок на бумаге. Согласовываем стиль.</p>
+    </div>
+
+    <!-- Этап 3 -->
+    <div class="process-step">
+      <div class="step-number">03</div>
+      <h3>Вёрстка и сборка</h3>
+      <p>Пишу чистый код (HTML/CSS ), добавляю адаптив и анимации. Тестирую на разных устройствах.</p>
+    </div>
+
+    <!-- Этап 4 -->
+    <div class="process-step">
+      <div class="step-number">04</div>
+      <h3>Сдача и поддержка</h3>
+      <p>Показываю готовый сайт, обучаю, как менять текст. Даю 2 недели бесплатной поддержки.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Блок калькулятора -->
+<section id="calculator" class="container" style="padding: 80px 0; text-align: center;">
+  <h2>Рассчитать стоимость проекта</h2>
+  <p style="margin-bottom: 40px; color: #666;">Укажите параметры, чтобы получить примерную стоимость</p>
+
+  <div class="calc-box">
+    <!-- Поле: Количество страниц -->
+    <div class="calc-row">
+      <label for="pages">Количество страниц</label>
+      <input type="range" id="pages" min="1" max="20" value="3" class="slider">
+      <div class="calc-value" id="pages-value">3 страницы</div>
+    </div>
+
+    <!-- Поле: Сложность -->
+    <div class="calc-row">
+      <label for="complexity">Сложность проекта</label>
+      <select id="complexity" class="select-style">
+        <option value="1000">Базовая (простой лендинг)</option>
+        <option value="3000" selected>Средняя (лендинг + калькулятор/форма)</option>
+        <option value="6000">Высокая (интернет-магазин, много анимации)</option>
+      </select>
+      <p class="calc-hint">От этого зависит цена за страницу</p>
+    </div>
+
+    <!-- Итоговая цена -->
+    <div class="calc-result">
+      <span>Примерная стоимость:</span>
+      <strong id="total-price">6 000 ₽</strong>
+    </div>
+
+    <button type="button" class="btn" style="width: 100%; max-width: 300px; margin-top: 30px;">Заказать расчёт у меня</button>
+  </div>
+</section>
+
+  <!-- Секция контактов -->
+  <section id="contacts" class="container" style="padding: 80px 0; text-align: center;">
+    <h2>Связаться со мной</h2>
+    <p style="margin-bottom: 40px; color: #555;">
+      Готов обсудить твой проект. Напиши мне в ВК или на почту — отвечу в течение 3-5 часов.
+    </p>
+    
+    <div class="contacts-grid">
+      <!-- Контакт 1 -->
+      <a href="tel:+7914-434-49-73" class="contact-item">
+        <span class="contact-icon">📱</span>
+        <span class="contact-text">+7914-434-49-73</span>
+      </a>
+      
+      <!-- Контакт 2 -->
+      <a href="mailto:email@example.com" class="contact-item">
+        <span class="contact-icon">✉</span>
+        <span class="contact-text">shustserega4@gmail.com</span>
+      </a>
+      
+      <!-- Контакт 3 -->
+      <a href="https://t.me/username" class="contact-item" target="_blank" rel="noopener noreferrer">
+        <span class="contact-icon">💬</span>
+        <span class="contact-text">@ShusTaRiK</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- Подвал сайта -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-col">
+          <h4>Сергей</h4>
+          <p>Верстаю сайты на HTML/CSS .
+Делаю аккуратно и с анимациями.</p>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Навигация</h4>
+          <ul style="list-style: none; padding: 0;">
+            <li><a href="#process" style="color: #7f8c8d; text-decoration: none;">Как я работаю</a></li>
+            <li><a href="#contacts" style="color: #7f8c8d; text-decoration: none;">Контакты</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Соцсети</h4>
+          <!-- Сюда можно вставить ссылки на ВК, Behance, Telegram -->
+          <a href="https://vk.ru/id684351090" style="color: #3498db; text-decoration: none; margin-right: 15px;">VK</a>
+        </div>
+      </div>
+      
+      <div class="copyright">
+        &copy; 2026 Сергей. Все права защищены.
+      </div>
+    </div>
+  </footer>
+  <script src="app.js"></script>  
+</body>
+</html>
